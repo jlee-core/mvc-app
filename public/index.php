@@ -10,5 +10,5 @@ $allowed = ['index', 'show'];
 if (in_array($action, $allowed, true)) {
   $controller->$action();
 } else {
-  echo "存在しないアクションです";
+  echo "指定されたアクションは存在しません。";
 }

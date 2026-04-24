@@ -4,14 +4,20 @@ MVC構造を理解するためのプロジェクト
 ## ディレクトリ構成（最小構成）
 ```bash
 mvc-app/
-├── controllers/
-│   └── ProductController.php
 ├── models/
-│   └── Product.php
+│   └── UserModel.php
+├── controllers/
+│   └── UserController.php
 ├── views/
-│   └── product-list.php
+│   ├── templates/
+│   │   ├── header.php
+│   │   └── footer.php
+│   └── user/
+│       └── list.php
 ├── public/
 │   └── index.php
+└── config/
+    └── db.php
 ```
 
 ## 動作確認
